@@ -1,7 +1,7 @@
 {
-  "pack": {
-    "description": "aa",
-    "min_format": [121,0],
-    "max_format": [121,0]
-  }
+    "pack": {
+        "description": [{"fallback":"Join Messages", "color":"#e9e9f1","underlined": true, "translate": "mcmeta.joinmesssages.1"}, {"fallback":": Simple Welcome Messages", "color":"#8c81da","underlined": false, "translate": "mcmeta.joinmesssages.2"}, {"text":" [×VER×]","color": "#57575c","underlined": false}, {"text":" | ","color":"#57575c","underlined": false},{"fallback":"by bluffcon + ArbiterLib", "color":"#cdcdd1","underlined": false, "translate": "mcmeta.joinmesssages.3"}],
+        "min_format": [121,0],
+        "max_format": [121,0]
+    }
 }
