@@ -20,7 +20,6 @@
   "modrinth": {
     "project_id": "sqWBioVW",
     "game_versions": ["26.3"],
-    "channel": "release",
     "environment": "server_only"
   },
 
