@@ -4,7 +4,7 @@
   "description": "Simple configurable join messages",
   "license": "MIT",
   "authors": ["bluffcon"],
-  "homepage": "https://modrinth.com/datapack/joinmessages",
+  "homepage": "https://modrinth.com/datapack/join_messages",
   "sources": "https://github.com/bluffcon/joinmessages",
   "issues": "https://github.com/bluffcon/joinmessages/issues",
   "icon": "pack.png",
