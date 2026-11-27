@@ -5,6 +5,8 @@
 
 Join Messages is a simple datapack that lets you create a message that shows when new players join the world, or when they rejoin it again!
 
+This is a datapack, so it can be used on 100% vanilla servers, Realms, and singleplayer worlds!
+
 ## How to use ✒️
 The text that Join Messages uses is standard Minecraft Raw JSON text. **You can generate it using tools like [Datapack Wiki's Text Editor](https://text.datapackhub.net/).**
 
