@@ -1,0 +1,31 @@
+{
+  "id": "joinmessages",
+  "name": "Join Messages",
+  "description": "Simple configurable join messages",
+  "license": "MIT",
+  "authors": ["bluffcon"],
+  "homepage": "https://modrinth.com/datapack/joinmessages",
+  "sources": "https://github.com/bluffcon/joinmessages",
+  "issues": "https://github.com/bluffcon/joinmessages/issues",
+  "icon": "pack.png",
+
+  "main_mod": false,
+
+  "library": {
+    "id": "arbiterlib",
+    "modrinth_project_id": "aHzaVmyo",
+    "min_version": 20
+  },
+
+  "modrinth": {
+    "project_id": "sqWBioVW",
+    "game_versions": ["26.3"],
+    "channel": "release",
+    "environment": "server_only"
+  },
+
+  "resource_pack": {
+    "present": false,
+    "required": false
+  }
+}
